@@ -57,9 +57,6 @@ function App() {
           </Routes>
         </main>
 
-        {/* Common Footer */}
-         {/* <Footer /> */}
-
       </div>
     </BrowserRouter>
   );
